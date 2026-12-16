@@ -1,0 +1,65 @@
+{
+  "package": "CanopyGuard Master Build Package",
+  "files": [
+    {
+      "path": "DATABASE_AND_API_CONTRACT.md",
+      "bytes": 8325,
+      "sha256": "c0fb5a120a6ceb3e492a5a6e2a8fb133bf4083eed9470aa8ac9e4c81f98d590f"
+    },
+    {
+      "path": "DATA_CATALOGUE_AND_PROVENANCE.md",
+      "bytes": 9064,
+      "sha256": "2d5b6c9a7f1b2ba54f9eb77a2d80dc49abb8d9ca72b7e9f80e76d2db494da4d0"
+    },
+    {
+      "path": "DESIGN_AND_MOTION_SPEC.md",
+      "bytes": 8304,
+      "sha256": "3ee564759bc07c5e8d01dc58fbea29896de5497e900f3d992e75f7cfb1a2b579"
+    },
+    {
+      "path": "GOVERNANCE_SECURITY_ACCESSIBILITY.md",
+      "bytes": 4514,
+      "sha256": "196d267fe82d42d9667cb371f164956ff77f9519d50b6c36e34820e3a9e66bf1"
+    },
+    {
+      "path": "INFORMATION_ARCHITECTURE.md",
+      "bytes": 5491,
+      "sha256": "f697262c8b34f99f9f540c403904a33bd353d9e0bc44d68b4cd5fe0b13eef5a7"
+    },
+    {
+      "path": "MASTER_BUILD_PROMPT.md",
+      "bytes": 44282,
+      "sha256": "6b627a494063d0acc24ad5ef4a47819673b6e03c927762ea47793a63ee02e6c7"
+    },
+    {
+      "path": "OPERATIONS_AND_HANDOVER.md",
+      "bytes": 3307,
+      "sha256": "f8fa6368c03bac0ecc467c51f24abd918468b7459f747028cfd50637d4968aaf"
+    },
+    {
+      "path": "PHASED_DELIVERY_AND_ACCEPTANCE.md",
+      "bytes": 4571,
+      "sha256": "61db884300c5761ab566d3ca0eff2777303e4beb10a07a20fc63eb479bc47c8e"
+    },
+    {
+      "path": "PRODUCT_REQUIREMENTS.md",
+      "bytes": 5168,
+      "sha256": "8aee67ec2240ffa8f30dc3b7b07efd855f573fde4e5872f4839b31bd9afb108e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4408,
+      "sha256": "c86fd1c20c991ee660b4d6af90a1ccd524a34140c07bf147df100d650232ac7f"
+    },
+    {
+      "path": "SYSTEM_ARCHITECTURE.md",
+      "bytes": 6052,
+      "sha256": "c68748576f1a9f5b0fbccef8ecddf5b8b6cbbab4756695d5ffbec6f2fb19446e"
+    },
+    {
+      "path": "docs/REFERENCE_NOTES.md",
+      "bytes": 1297,
+      "sha256": "1308e68efec4cbb70004fa06d348a65d57d448f90cdcf675f2bc4b95b7eade57"
+    }
+  ]
+}
