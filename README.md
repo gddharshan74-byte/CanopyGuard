@@ -9,8 +9,6 @@ CanopyGuard is an urban-forestry intelligence and civic-action platform designed
 
 ## Team
 
-Fill in the confirmed team details before final hackathon submission:
-
 - **Team number:** 34
 - **Team name:** THE FLASH
 - **Team members:** Dharshan G, Pavin K Pradeep , ShreeRam Prakasan
